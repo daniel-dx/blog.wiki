@@ -118,27 +118,27 @@ $ cook
 
 ```
 # cook 即为命令
-cook
+$ cook
 
 # start 即为 cook 的 子命令
-cook start
+$ cook start
 ```
 
 - 命令选项（options）
 
 ```
 # -V 为简写模式（short flag）的选项（注意：只能一个字母，多个字母代表多个选项）
-cook -V
+$ cook -V
 
 # --version 为全写模式（long name）的选项
-cook --version
+$ cook --version
 ```
 
 - 命令参数（argument）
 
 ```
 # source.js 和 target.js 都为 cp 命令的参数
-cp source.js target.js
+$ cp source.js target.js
 ```
 
 > 其实，子命令也是命令的参数
@@ -152,7 +152,7 @@ Ok，从以上的介绍来看，我们要实现一个 CLI，对入参（包括 s
 - 模块安装
 
 ```
-npm i commander
+$ npm i commander
 ```
 
 - src/index.js 示例
@@ -249,7 +249,7 @@ $ cook start pizza -f apple
 - 模块安装
 
 ```
-npm i execa
+$ npm i execa
 ```
 
 - src/index.js 示例
@@ -285,12 +285,12 @@ $ cook npm-version
 
 有些时候我们希望 CLI 能通过一问一答的方式与用户互动，用户通过输入或选择的方式来提供我们想要的信息。
 
-> 一阵大风吹过，`Inquirer.js` 踏着七彩云飞奔而来。
+> 就在此时，一阵大风吹过，只见 `Inquirer.js` 踏着七彩云飞奔而来。
 
 - 模块安装
 
 ```
-npm i inquirer
+$ npm i inquirer
 ```
 
 最常见的场景是：文本输入，是否选项，复选，单选。例子如下：
@@ -355,7 +355,7 @@ export function cli(args) {
 - 模块安装
 
 ```
-npm i ora
+$ npm i ora
 ```
 
 - src/index.js 示例
@@ -403,7 +403,7 @@ export function cli(args) {
 - 模块安装
 
 ```
-npm i listr
+$ npm i listr
 ```
 
 - src/index.js 示例
@@ -464,7 +464,7 @@ export function cli(args) {
 - 模块安装
 
 ```
-npm i chalk
+$ npm i chalk
 ```
 
 - src/index.js 示例
@@ -494,7 +494,7 @@ export function cli(args) {
 - 模块安装
 
 ```
-npm i boxen
+$ npm i boxen
 ``` 
 
 - src/index.js 示例
@@ -526,10 +526,11 @@ export function cli(args) {
   },
 }
 ```
+
 临门一脚，发射：
 
 ```
-npm publish
+$ npm publish
 ```
 
 OK，已经对全世界发布了你的 CLI 了，现在你可以到 https://www.npmjs.com/ 去查询下你发布的 CLI 了。
@@ -541,7 +542,7 @@ OK，已经对全世界发布了你的 CLI 了，现在你可以到 https://www.
 - 模块安装
 
 ```
-npm i update-notifier
+$ npm i update-notifier
 ```
 
 - src/index.js 示例
