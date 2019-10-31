@@ -535,7 +535,7 @@ npm publish
 
 OK，已经对全世界发布了你的 CLI 了，现在你可以到 https://www.npmjs.com/ 去查询下你发布的 CLI 了。
 
-## 温馨提醒：该升级了
+## > 温馨提醒：该升级了
 
 > update-notifier：终于到我了，我等到花儿已谢了。 X﹏X
 
